@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            
+            width: 35%;
+            color: black;
+            font-size: x-large;
+            transition: all 0.5s ease;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            border: 5px solid black;
+            border-radius: 30px;
+            font-weight: bolder;
+            box-shadow: 15px 15px 15px  black;
+        
+
+        }
+        div:hover{
+            transform: translateY(30px);
+            
+
+        }
+            
+
+
+            
+        
+        button:hover{
+            transform: scale(1.2);
+        }
+        body{
+            background-image: url(https://cdn.dealeraccelerate.com/rkm/1/4991/355399/1920x1440/1970-dodge-charger-r-t);
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        input{
+            width: 300px;
+            height: 40px;
+            border: 3px solid black;
+            border-radius: 30px;
+        }
+        button{
+            width: 150px;
+            height: 40px;
+            border: 3px solid rgb(226, 230, 232);
+            border-radius: 30px;
+            background-color: rgb(11, 10, 10);
+            color: aliceblue;
+            font-size: large;
+            
+        }
+        td{
+            padding-bottom: 30px;
+            
+        }
+    </style>
+</head>
+<body>
+    <div >
+    <h1>Login Here</h1>
+   
+    <form>
+        <table>
+            <tr>
+                <td><label for="na">Name</label></td>
+                <td><input type="text" id="na"></td>
+            </tr>
+            <tr>
+                <td><label for="nu">Age</label></td>
+                <td><input type="number" id="nu"></td>
+            </tr>
+            <tr>
+                <td><label for="email">Email</label></td>
+                <td><input type="email" id="email"></td>
+            </tr>
+            <tr>
+                <td><label for="pass">Password</label></td>
+                <td><input type="password" id="pass"></td>
+            </tr>
+            <tr>
+                <td><button>Login</button></td>
+            </tr>
+        </table>
+    </form>
+    <div id="demo">
+
+    </div>
+    </div>
+</body>
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+<script>
+    function googleTranslateElementInit(){
+        new google.translate.TranslateElement({pageLanguage:'en'},'demo');
+    }
+</script>
+</html>
